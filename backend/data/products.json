@@ -1,0 +1,23 @@
+[
+  {
+    "id": "p1",
+    "name": "Wireless Headphones",
+    "price": 59.99,
+    "description": "Comfortable wireless headphones with 20h battery.",
+    "image": "/images/headphones.jpg"
+  },
+  {
+    "id": "p2",
+    "name": "Smart Watch",
+    "price": 129.99,
+    "description": "Track activity & notifications.",
+    "image": "/images/watch.jpg"
+  },
+  {
+    "id": "p3",
+    "name": "Bluetooth Speaker",
+    "price": 39.99,
+    "description": "Portable speaker with rich bass.",
+    "image": "/images/speaker.jpg"
+  }
+]
